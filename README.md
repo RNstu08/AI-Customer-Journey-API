@@ -16,3 +16,5 @@ This is the live API for the AI Customer Journey Optimization project. It provid
 - Generate a personalized outreach email using Generative AI.
 
 Access the interactive API documentation at the `/docs` endpoint.
+
+The full write-up (architecture, results, setup) is in [README_project.md](README_project.md).
